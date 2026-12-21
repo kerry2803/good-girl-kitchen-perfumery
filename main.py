@@ -1,16 +1,11 @@
 #!/usr/bin/env python3
-"""Write one Good Girl-inspired kitchen perfumery recipe to /output/entry.txt."""
+"""Write the two-stage Good Girl-inspired recipe to entry.txt."""
 import os
 
-ENTRY = """Good Girl-inspired perfume, 50 g, 20% concentrate.
-Weigh on 0.01 g scale (g, % of batch):
-Heart, bright floral: tuberose absolute 1.50 g (3.0%, potent); jasmine sambac absolute 1.50 g (3.0%, potent).
-Middle: coffee extract oil 1.20 g (2.4%, bitter, cuts sweet); cacao absolute 0.80 g (1.6%, dark depth).
-Base, sweet: almond fragrance oil 1.00 g (2.0%, nutty, not carrier oil); tonka bean absolute 1.50 g (3.0%, warm); vanilla absolute 2.50 g (5.0%, largest, softens all).
-Carrier: perfumer's alcohol 40.00 g (80.0%). Concentrate 10.00 g + alcohol = 50 g, 100%.
-Mix in clean glass: vanilla, tonka, cacao, almond, coffee, florals last; add alcohol, seal, shake 30 seconds. No heat/water.
-Cure 21 days cool/dark; shake daily week 1, rest 48 h, filter once if cloudy, bottle. Label date+ingredients.
-Safety: cosmetic-grade oils, never above supplier maximum (if lower, cut that oil, top up alcohol). Patch test inside elbow, wait 24 h, stop if itchy/red. Away from flame/eyes; not on broken skin."""
+ENTRY = """Good Girl-inspired perfume, 50.00 g, 20% concentrate, two-stage cure. Weigh in grams (0.01 g scale); % is of batch.
+Stage 1 dessert base, 7 days: vanilla absolute 1.40 g (2.8%), tonka bean absolute 1.40 g (2.8%), almond extract 1.00 g (2.0%, sweet nut, not carrier oil); middle: coffee extract 1.50 g (3.0%, bitter), cacao absolute 1.00 g (2.0%, dark). Add 30.00 g perfumer's alcohol in clean glass, seal, shake 30 sec, macerate cool/dark, shake daily.
+Stage 2 bright heart: fold in tuberose absolute 1.40 g (2.8%) and jasmine sambac absolute 1.30 g (2.6%) with remaining 10.00 g alcohol (40.00 g, 80.0% total). Concentrate 10.00 g; total 50.00 g, 100%. Cure 14 more days (21 total), shake every other day, rest 48 h, filter once if cloudy, bottle, label date+ingredients.
+Safety: cosmetic-grade only; never exceed supplier maximum (if lower, cut that material, top up alcohol). No heat/water; away from flame/eyes, not broken skin. Patch test inside elbow 24 h; stop if red/itchy."""
 
 
 def main():
